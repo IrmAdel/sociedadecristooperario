@@ -68,7 +68,6 @@ button[type=submit]:active,.pdf-download a:active,.tag-btn:active{transform:scal
 .hino{text-align:center;margin:3rem 0}
 .hino .hino{margin:0}
 .hino-titulo{font-size:2.2rem}
-.hino-titulo::after{content:"A fé que professamos (H.E. 268)";display:block;font-size:1.15rem;font-weight:400;color:var(--rubrica)}
 .hino-box{border-block:1px solid var(--ouro);padding:2rem 0;line-height:1.9}
 .modal{display:none;position:fixed;inset:0;z-index:2000;background:rgba(20,8,30,.75);align-items:center;justify-content:center;padding:1rem}
 .modal-content{position:relative;background:var(--papel);max-width:32rem;max-height:90vh;overflow:auto;border-radius:6px;padding:2.5rem 1.5rem 1.5rem}
@@ -157,3 +156,4 @@ nav{padding-inline:max(1.25rem,calc((100% - 70rem)/2))}
 .capa-in{align-items:center}
 .capa-in .logo-header{justify-self:end;max-width:18rem}
 @media(max-width:760px){.capa-in .logo-header{justify-self:center;max-width:11rem}}
+.hino audio{width:100%;max-width:28rem;margin-bottom:var(--e3)}
