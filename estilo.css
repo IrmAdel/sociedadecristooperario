@@ -157,3 +157,4 @@ nav{padding-inline:max(1.25rem,calc((100% - 70rem)/2))}
 .capa-in .logo-header{justify-self:end;max-width:18rem}
 @media(max-width:760px){.capa-in .logo-header{justify-self:center;max-width:11rem}}
 .hino audio{width:100%;max-width:28rem;margin-bottom:var(--e3)}
+main p.quote-source{text-align:right;hyphens:manual;color:var(--suave);margin-top:var(--e3)}
