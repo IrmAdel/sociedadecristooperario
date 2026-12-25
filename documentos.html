@@ -1,183 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Página em construção</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/png" href="favicon.png">
-
-  <style>
-    /* Reset básico */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: linear-gradient(to bottom, #3a1b5a, #6a3fa0, #b18ae0);
-      color: #2a143d;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* NAVBAR */
-    nav {
-      position: sticky;
-      top: 0;
-      background-color: #3A1B5A;
-      padding: 0.8rem 1rem;
-      z-index: 1000;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.35);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    nav .logo-nav {
-      font-family: 'EB Garamond', serif;
-      font-size: 2rem;
-      color: #C9A24D;
-      letter-spacing: 1px;
-      margin-left: 0.5rem; /* distância no mobile */
-    }
-
-    nav ul {
-      display: flex;
-      list-style: none;
-      gap: 1.5rem;
-      transition: max-height 0.3s ease;
-    }
-
-    nav ul li a {
-      color: #E6D8A8;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      transition: color 0.3s ease;
-    }
-
-    nav ul li a:hover {
-      color: #F5EBCB;
-    }
-
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      cursor: pointer;
-      gap: 5px;
-    }
-
-    .hamburger div {
-      width: 25px;
-      height: 3px;
-      background-color: #E6D8A8;
-    }
-
-    main {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-    }
-
-    .box {
-      max-width: 600px;
-      background: rgba(255, 255, 255, 0.06);
-      padding: 3rem 2.5rem;
-      border-radius: 6px;
-      box-shadow: 0 0 14px rgba(0,0,0,0.3);
-      text-align: center;
-    }
-
-    .box h1 {
-      font-family: 'EB Garamond', serif;
-      font-size: 2.6rem;
-      letter-spacing: 2px;
-      color: #C9A24D;
-      margin-bottom: 1.2rem;
-      text-transform: uppercase;
-    }
-
-    .box p {
-      font-size: 1.05rem;
-      line-height: 1.7;
-      color: #F1ECF8;
-      margin-bottom: 1.4rem;
-    }
-
-    .box .small {
-      font-size: 0.95rem;
-      color: #E6D8A8;
-      font-style: italic;
-    }
-
-    /* RESPONSIVO */
-    @media (max-width: 900px) {
-      nav .logo-nav {
-        font-size: 1.8rem;
-      }
-      nav ul {
-        gap: 1rem;
-      }
-    }
-
-    @media (max-width: 600px) {
-      nav .logo-nav {
-        margin-left: 0.5rem;
-      }
-
-      nav ul {
-        flex-direction: column;
-        width: 100%;
-        max-height: 0;
-        overflow: hidden;
-        margin-top: 0.5rem;
-      }
-
-      nav ul.show {
-        max-height: 500px;
-      }
-
-      .hamburger {
-        display: flex;
-      }
-
-      /* Apenas no mobile: título menor */
-      .box h1 {
-        font-size: 1.8rem;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página em construção</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-  <nav>
-    <div class="logo-nav">Cristo Operário</div>
-    <div class="hamburger" id="hamburger">
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
-    <ul id="nav-links">
-      <li><a href="sobrenos.html">Sobre nós</a></li>
-      <li><a href="regra.html">Regra</a></li>
-      <li><a href="loc.html">LOC</a></li>
-      <li><a href="catecismo.html">Catecismo</a></li>
-      <li><a href="postagens.html">Postagens</a></li>
-      <li><a href="inicio.html">Início</a></li>
-      <li><a href="contato.html">Contato</a></li>
-    </ul>
-  </nav>
-
-  <main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<nav aria-label="Principal"><a class="logo-nav" href="inicio.html">Cristo Operário</a><button class="hamburger" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><ul id="nav-links"><li><a href="inicio.html">Início</a></li><li><a href="sobrenos.html">Sobre nós</a></li><li><a href="regra.html">Regra</a></li><li><a href="loc.html">LOC</a></li><li><a href="catecismo.html">Catecismo</a></li><li><a href="postagens.html">Postagens</a></li><li><a href="documentos.html" aria-current="page">Documentos</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
+<main id="conteudo">
     <div class="box">
       <h1>Página ainda não disponível</h1>
       <p>Pedimos desculpas. Esta página ainda está em processo de elaboração e será publicada em breve.</p>
@@ -185,16 +20,7 @@
       <p class="small">Volte em breve.</p>
     </div>
   </main>
-
-  <script>
-    // Menu hamburguer mobile
-    const hamburger = document.getElementById('hamburger');
-    const navLinks = document.getElementById('nav-links');
-
-    hamburger.addEventListener('click', () => {
-      navLinks.classList.toggle('show');
-    });
-  </script>
-
+<footer><p>Lex orandi, lex credendi</p><a href="https://instagram.com/soc.ac.cristooperario">@soc.ac.cristooperario</a></footer>
+<script src="site.js"></script>
 </body>
 </html>
