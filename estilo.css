@@ -118,3 +118,33 @@ footer{border-top:8px solid var(--vermelho)}
 .insta{text-align:center}
 .insta h2{margin:0 0 1.5rem;font:900 2.6rem/1 var(--sans);font-stretch:68%;text-transform:uppercase}
 #instagram{margin-bottom:1.5rem}
+
+/* Proporção áurea: espaços em Fibonacci (8, 13, 21, 34, 55, 89) e letras na razão √φ (1,272) */
+:root{--e1:.5rem;--e2:.8125rem;--e3:1.3125rem;--e4:2.125rem;--e5:3.4375rem;--e6:5.5625rem;
+--t0:1.2rem;--t1:1.53rem;--t2:1.94rem;--t3:2.47rem;--t4:3.14rem}
+body{font-size:var(--t0);line-height:1.618}
+header{padding-block:var(--e5)}
+main{max-width:42rem;padding:var(--e5) var(--e3)}
+header h1{font-size:clamp(var(--t4),9vw,6.47rem)}
+header h2{font-size:var(--t1)}
+main h1{font-size:clamp(var(--t3),6vw,var(--t4))}
+main h2{font-size:var(--t2);margin:var(--e5) 0 var(--e3)}
+main h3,main h4{font-size:var(--t1);margin:var(--e4) 0 var(--e2)}
+.bandeiras{padding-block:var(--e5)}
+.bandeiras h2,.insta h2,#posts-header h2{font-size:var(--t3);margin-bottom:var(--e4)}
+.bandeiras ul{gap:var(--e4);margin-bottom:var(--e4)}
+.capa-in{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--e5);max-width:70rem;margin:0 auto}
+.capa-in .logo-header{justify-self:center;width:100%;max-width:17rem;height:auto}
+main p,main blockquote{margin-bottom:var(--e3)}
+article.post{padding:var(--e3)}
+.inicio main,.posts-grid{gap:var(--e3)}
+.retratos{gap:var(--e4);margin-block:var(--e5)}
+.hino{margin-block:var(--e6)}
+footer{padding:var(--e5) var(--e3)}
+
+/* Textos justificados, com hifenização para não abrir buracos entre as palavras */
+main p,main blockquote,.subtitle,.bandeiras p,.modal-content p{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+.hino-box p,.box p,.insta p,.pdf-download{text-align:center;hyphens:manual}
+.quote-source{text-align:right}
+
+@media(max-width:760px){.capa-in{grid-template-columns:1fr;gap:var(--e4)}.capa-in .logo-header{order:-1;max-width:11rem}}
