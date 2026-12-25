@@ -149,3 +149,11 @@ main p,main blockquote,.subtitle,.bandeiras p,.modal-content p{text-align:justif
 
 @media(max-width:760px){.capa-in{grid-template-columns:1fr;gap:var(--e4)}.capa-in .logo-header{order:-1;max-width:11rem}}
 .logo-nav{display:flex;align-items:center;gap:.5rem}
+
+/* Alinhamento do menu e da capa */
+nav{padding-inline:max(1.25rem,calc((100% - 70rem)/2))}
+.logo-nav{display:inline-flex;align-items:center;gap:.5rem;line-height:1}
+.logo-nav img{display:block;width:28px;height:34px;flex:none}
+.capa-in{align-items:center}
+.capa-in .logo-header{justify-self:end;max-width:18rem}
+@media(max-width:760px){.capa-in .logo-header{justify-self:center;max-width:11rem}}
