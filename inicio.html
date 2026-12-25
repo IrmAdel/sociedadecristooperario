@@ -5,34 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soc. Cristo Operário</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="estilo.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<nav aria-label="Principal"><a class="logo-nav" href="inicio.html">Cristo Operário</a><button class="hamburger" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><ul id="nav-links"><li><a href="inicio.html" aria-current="page">Início</a></li><li><a href="sobrenos.html">Sobre nós</a></li><li><a href="regra.html">Regra</a></li><li><a href="loc.html">LOC</a></li><li><a href="catecismo.html">Catecismo</a></li><li><a href="postagens.html">Postagens</a></li><li><a href="documentos.html">Documentos</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<header>
-  <div class="header-block">
-    <img src="logo.png" alt="Brasão da Sociedade Cristo Operário" class="logo-header" />
-    <div class="header-text">
-      <h2>sociedade anglo-católica do</h2>
-      <h1>Cristo Operário</h1>
-      <p>"Lex orandi, lex credendi"</p>
-    </div>
-  </div>
-</header>
+<nav aria-label="Principal"><a class="logo-nav" href="inicio.html">Cristo Operário</a><button class="hamburger" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><ul id="nav-links"><li><a href="inicio.html" aria-current="page">Início</a></li><li><a href="sobrenos.html">Sobre nós</a></li><li><a href="regra.html">Regra</a></li><li><a href="loc.html">LOC</a></li><li><a href="catecismo.html">Catecismo</a></li><li><a href="postagens.html">Postagens</a></li><li><a href="contato.html" class="juntar">Junte-se</a></li></ul></nav>
+<header class="capa"><div class="capa-in"><div><p>Sociedade Anglo-Católica do Cristo Operário</p><h1>Unidade na diversidade</h1><p class="lema">Lex orandi, lex credendi</p><div class="acoes"><a class="botao" href="contato.html">Junte-se a nós</a><a class="botao vazado" href="sobrenos.html">Quem somos</a></div></div><img src="logo.png" alt="Brasão da Sociedade Cristo Operário" class="logo-header"></div></header>
+<section class="bandeiras" aria-labelledby="band"><div><h2 id="band">Nossas bandeiras</h2><ul>
+<li><h3>Fidelidade à Tradição</h3><p>Seguimos o Tripé de Hooker: Escritura, Tradição e Razão.</p></li>
+<li><h3>Catolicidade</h3><p>Acreditamos na Fé Santa, Católica e Apostólica, em comunhão ecumênica.</p></li>
+<li><h3>Liberdade teológica</h3><p>Todas as visões que não contrariem os Dogmas da Santa Fé são permitidas.</p></li></ul>
+<a href="regra.html">Leia a Regra completa</a></div></section>
 
 <main id="conteudo">
   <div id="posts-header">
     <h2>Novidades</h2>
     <div id="filters">
-      <select id="filter-time" aria-label="Filtro de tempo">
-        <option value="all">Todos os tempos</option>
-        <option value="30days">Últimos 30 dias</option>
-        <option value="6months">Últimos 6 meses</option>
-        <option value="1year">Último ano</option>
-      </select>
       <input type="search" id="search-input" placeholder="Pesquisar..." aria-label="Pesquisar" />
     </div>
   </div>

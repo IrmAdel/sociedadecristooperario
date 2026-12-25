@@ -1,5 +1,5 @@
 :root{--roxo:#2f1547;--roxo-2:#4b1e6d;--ouro:#d4af5a;--ouro-claro:#eadcae;--papel:#fbfaf7;--tinta:#22162d;--suave:#5d5069;--rubrica:#951b30;--linha:#ddd5e3;
---serifa:'EB Garamond',Georgia,serif;--sans:'Source Sans 3',system-ui,sans-serif}
+--serifa:'EB Garamond',Georgia,serif;--sans:'Archivo',system-ui,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--papel);color:var(--tinta);font:1.2rem/1.65 var(--serifa);min-height:100vh;display:flex;flex-direction:column;overflow-wrap:break-word}
 img{max-width:100%}
@@ -84,3 +84,32 @@ footer a{color:#fff;font-style:normal}
 }
 @media(max-width:600px){.retratos{flex-direction:column}.desktop-text{display:none}.retrato-card{cursor:pointer}}
 @media(min-width:601px){.modal{display:none!important}}
+
+/* Linguagem de cartaz: blocos de cor chapada e títulos condensados */
+:root{--vermelho:#c8102e;--ouro:#f2c14e;--rubrica:#b00e28}
+header{text-align:left;border-bottom:8px solid var(--vermelho);padding:3.5rem max(1.25rem,calc((100% - 70rem)/2))}
+header h1,main h1,#posts-header h2,.bandeiras h2,.hino-titulo,.logo-nav{font-family:var(--sans);font-stretch:68%;font-weight:900;text-transform:uppercase;line-height:1}
+header h1{font-size:clamp(3rem,10vw,6.5rem);color:#fff}
+header h2{color:var(--ouro)}
+nav li a{font-weight:600}
+nav li a.juntar{background:var(--vermelho);color:#fff;border-radius:3px;padding:.4rem 1rem}
+.botao{display:inline-block;background:var(--vermelho);border:2px solid var(--vermelho);color:#fff;padding:.8rem 1.5rem;font:700 1.05rem var(--sans);text-decoration:none;border-radius:3px}
+.botao.vazado{background:none;border-color:#fff}
+.botao:active{transform:scale(.97)}
+.capa-in{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:2rem}
+.capa-in>div{flex:1 1 22rem}
+.lema{margin:.8rem 0 1.5rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem;font-style:normal}
+.bandeiras{background:var(--vermelho);color:#fff;padding:3rem max(1.25rem,calc((100% - 70rem)/2))}
+.bandeiras h2{font-size:2.6rem;margin-bottom:1.5rem}
+.bandeiras ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem;list-style:none;margin-bottom:1.5rem}
+.bandeiras li{border-top:4px solid #fff;padding-top:.8rem}
+.bandeiras h3{font:800 1.4rem var(--sans);margin-bottom:.4rem}
+.bandeiras a{color:#fff;font:700 1.05rem var(--sans)}
+.inicio main,body:has(.posts-grid) main{max-width:72rem}
+#posts-header h2{font-size:2.6rem}
+.inicio main,.posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:1.5rem;align-content:start}
+.inicio #posts-header,.inicio .vazio{grid-column:1/-1}
+article.post{background:#fff;border:1px solid var(--linha);border-top:6px solid var(--vermelho);padding:1.4rem}
+article.post h3{font:800 1.4rem/1.2 var(--sans);margin-bottom:.6rem}
+footer{border-top:8px solid var(--vermelho)}

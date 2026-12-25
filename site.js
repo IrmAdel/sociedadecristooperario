@@ -5,13 +5,13 @@ menu?.addEventListener('click',()=>menu.setAttribute('aria-expanded',links.class
 // Filtros (início, postagens e catecismo); a busca ignora acentos
 const norm=(t)=>t.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const periodo=$('#filter-time'), busca=$('#search, #search-input'), posts=$$('article.post');
-if(periodo&&busca){
-  const vazio=Object.assign(document.createElement('p'),{className:'vazio',textContent:'Nada encontrado. Tente outra palavra ou outro período.',hidden:true});
+if(busca){
+  const vazio=Object.assign(document.createElement('p'),{className:'vazio',textContent:'Nada encontrado. Tente outra palavra ou outro filtro.',hidden:true});
   vazio.setAttribute('role','status');
   $('main').append(vazio);
   let tag='all';
   const filtrar=()=>{
-    const dias={'30days':30,'6months':183,'1year':365}[periodo.value]||Number(periodo.value)||Infinity;
+    const dias=Number(periodo?.value)||Infinity;
     const texto=norm(busca.value.trim());
     let n=0;
     posts.forEach(p=>{
@@ -21,7 +21,7 @@ if(periodo&&busca){
     });
     vazio.hidden=n>0;
   };
-  periodo.addEventListener('change',filtrar); busca.addEventListener('input',filtrar);
+  periodo?.addEventListener('change',filtrar); busca.addEventListener('input',filtrar);
   $$('.tag-btn').forEach(b=>b.addEventListener('click',()=>{
     tag=b.dataset.tag;
     $$('.tag-btn').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});
