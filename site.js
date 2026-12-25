@@ -41,3 +41,12 @@ $$('.retrato-card').forEach(c=>{
 });
 $$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m||e.target.closest('.close'))fechar();}));
 addEventListener('keydown',e=>{if(e.key==='Escape')fechar();});
+
+// Feed do Instagram (Behold): só carrega depois que o ID for colado no inicio.html
+const insta=$('#instagram');
+if(insta?.dataset.feed){
+  const w=document.createElement('behold-widget');
+  w.setAttribute('feed-id',insta.dataset.feed);
+  insta.replaceChildren(w);
+  document.head.append(Object.assign(document.createElement('script'),{type:'module',src:'https://w.behold.so/widget.js'}));
+}
