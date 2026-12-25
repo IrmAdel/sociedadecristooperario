@@ -158,3 +158,11 @@ nav{padding-inline:max(1.25rem,calc((100% - 70rem)/2))}
 @media(max-width:760px){.capa-in .logo-header{justify-self:center;max-width:11rem}}
 .hino audio{width:100%;max-width:28rem;margin-bottom:var(--e3)}
 main p.quote-source{text-align:right;hyphens:manual;color:var(--suave);margin-top:var(--e3)}
+
+/* Download do LOC com botão de ajuda */
+.pdf-download{display:flex;justify-content:center;align-items:stretch;gap:var(--e2)}
+.ajuda{width:3.2rem;flex:none;background:var(--roxo);color:#fff;border:0;border-radius:4px;font:700 1.25rem var(--sans);cursor:pointer}
+.aviso{margin:auto;width:min(28rem,calc(100% - 2rem));padding:var(--e4) var(--e3) var(--e3);border:1px solid var(--linha);border-top:6px solid var(--vermelho);border-radius:4px;background:#fff;color:var(--tinta);font-size:1.1rem;text-align:center}
+.aviso::backdrop{background:rgba(20,8,30,.6)}
+main .aviso p{text-align:center;hyphens:manual;margin-bottom:var(--e3)}
+.aviso button{background:none;border:1px solid var(--roxo);border-radius:4px;color:var(--roxo);padding:.45rem 1.2rem;cursor:pointer}
