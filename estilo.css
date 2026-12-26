@@ -166,3 +166,12 @@ main p.quote-source{text-align:right;hyphens:manual;color:var(--suave);margin-to
 .aviso::backdrop{background:rgba(20,8,30,.6)}
 main .aviso p{text-align:center;hyphens:manual;margin-bottom:var(--e3)}
 .aviso button{background:none;border:1px solid var(--roxo);border-radius:4px;color:var(--roxo);padding:.45rem 1.2rem;cursor:pointer}
+
+/* Inspirações: foto ao lado da biografia */
+.pessoas{margin-block:var(--e5)}
+.pessoa{display:grid;grid-template-columns:1fr 1.618fr;gap:var(--e4);align-items:start;padding-block:var(--e4);border-top:1px solid var(--linha)}
+.pessoa>img,.sem-foto{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.sem-foto{display:grid;place-items:center;background:#ece6f0;color:var(--suave);font:1rem var(--sans)}
+main .pessoa h3{margin:0}
+main .pessoa .tradicao{font:600 1rem var(--sans);color:var(--rubrica);text-align:left;margin-bottom:var(--e2)}
+@media(max-width:600px){.pessoa{grid-template-columns:1fr;gap:var(--e3)}.pessoa>img,.sem-foto{max-width:16rem;justify-self:center}}
