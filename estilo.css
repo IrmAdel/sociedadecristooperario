@@ -192,3 +192,6 @@ main .pessoa h3{text-align:center;font-size:var(--t1)}
 main .pessoa .tradicao{text-align:center;font-size:.95rem;margin:var(--e1) 0 var(--e2)}
 @media(max-width:900px){.pessoa{flex-basis:calc((100% - var(--e3)) / 2)}}
 @media(max-width:600px){.pessoa{flex-basis:100%;max-width:22rem}}
+
+/* Texto na mesma largura do menu: começa sob o escudo e termina sob o "Junte-se" */
+main,.inicio main,body:has(.posts-grid) main{max-width:72.5rem;padding-inline:1.25rem}
