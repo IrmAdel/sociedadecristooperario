@@ -195,3 +195,4 @@ main .pessoa .tradicao{text-align:center;font-size:.95rem;margin:var(--e1) 0 var
 
 /* Texto na mesma largura do menu: começa sob o escudo e termina sob o "Junte-se" */
 main,.inicio main,body:has(.posts-grid) main{max-width:72.5rem;padding-inline:1.25rem}
+.parceiros{grid-column:1/-1;border-top:1px solid var(--linha);margin-top:var(--e5)}
