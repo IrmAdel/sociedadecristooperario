@@ -175,3 +175,20 @@ main .aviso p{text-align:center;hyphens:manual;margin-bottom:var(--e3)}
 main .pessoa h3{margin:0}
 main .pessoa .tradicao{font:600 1rem var(--sans);color:var(--rubrica);text-align:left;margin-bottom:var(--e2)}
 @media(max-width:600px){.pessoa{grid-template-columns:1fr;gap:var(--e3)}.pessoa>img,.sem-foto{max-width:16rem;justify-self:center}}
+
+/* Páginas internas: topo compacto e centralizado, alinhado com o texto */
+header:not(.capa){text-align:center;padding-block:var(--e4) var(--e3)}
+header:not(.capa) h1{font-size:clamp(var(--t3),6vw,var(--t4))}
+header:not(.capa) h2{margin:var(--e1) 0 0}
+header:not(.capa) p{margin-top:var(--e1)}
+main{padding-top:var(--e4)}
+
+/* Galeria: 3 por linha, 2 no tablet, 1 no celular; a última linha fica centralizada */
+.pessoas{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--e4) var(--e3);width:min(70rem,calc(100vw - 2.5rem));position:relative;left:50%;transform:translateX(-50%)}
+.pessoa{display:flex;flex-direction:column;gap:var(--e3);flex:0 0 calc((100% - 2 * var(--e3)) / 3);padding:var(--e2);background:#fff;border:1px solid var(--linha);border-top:6px solid var(--vermelho)}
+.pessoa>img,.sem-foto{width:100%;max-width:none;aspect-ratio:4/5;object-fit:cover}
+main .pessoa p{font-size:1.1rem;line-height:1.55;margin-bottom:0}
+main .pessoa h3{text-align:center;font-size:var(--t1)}
+main .pessoa .tradicao{text-align:center;font-size:.95rem;margin:var(--e1) 0 var(--e2)}
+@media(max-width:900px){.pessoa{flex-basis:calc((100% - var(--e3)) / 2)}}
+@media(max-width:600px){.pessoa{flex-basis:100%;max-width:22rem}}
